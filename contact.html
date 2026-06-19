@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | Sharon Ashlley</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#0a192f;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:#64ffda;
+}
+
+.hero{
+    background:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    color:#0a192f;
+    margin-bottom:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.contact-info,
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h2,
+.contact-form h2{
+    color:#0077b6;
+    margin-bottom:20px;
+}
+
+.info-box{
+    margin-bottom:20px;
+}
+
+.info-box h3{
+    color:#0a192f;
+    margin-bottom:5px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0077b6;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005f8c;
+}
+
+.social-links{
+    margin-top:20px;
+}
+
+.social-links a{
+    display:inline-block;
+    margin-right:10px;
+    text-decoration:none;
+    color:white;
+    background:#0077b6;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+footer{
+    background:#0a192f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.contact-wrapper{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">ICT Portfolio</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="experience.html">Experience</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Contact Me</h1>
+
+<p>
+Feel free to reach out for professional opportunities,
+collaboration, internships, ICT support, or networking.
+</p>
+
+</section>
+
+<div class="container">
+
+<div class="contact-wrapper">
+
+<div class="contact-info">
+
+<h2>Contact Information</h2>
+
+<div class="info-box">
+<h3>Full Name</h3>
+<p>Sharon Ashlley</p>
+</div>
+
+<div class="info-box">
+<h3>Email Address</h3>
+<p>
+<a href="mailto:ashlleyoyu@gmail.com">
+ashlleyoyu@gmail.com
+</a>
+</p>
+</div>
+
+<div class="info-box">
+<h3>Phone Number</h3>
+<p>
+<a href="tel:+254703104026">
+0703104026
+</a>
+</p>
+</div>
+
+<div class="info-box">
+<h3>Career Field</h3>
+<p>
+ICT Attaché | Computer Support Technician |
+Aspiring Software Developer
+</p>
+</div>
+
+<div class="info-box">
+<h3>Availability</h3>
+<p>
+Available for internships, attachment opportunities,
+entry-level ICT positions, and collaborations.
+</p>
+</div>
+
+<div class="social-links">
+
+<a href="#">GitHub</a>
+
+<a href="#">LinkedIn</a>
+
+<a href="#">Portfolio</a>
+
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Send a Message</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Full Name"
+required>
+
+<input
+type="email"
+placeholder="Your Email Address"
+required>
+
+<input
+type="text"
+placeholder="Subject"
+required>
+
+<textarea
+rows="6"
+placeholder="Write your message here..."
+required>
+</textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Sharon Ashlley | ICT Attachment Portfolio
+</p>
+
+<p>
+Email: ashlleyoyu@gmail.com |
+Phone: 0703104026
+</p>
+
+</footer>
+
+</body>
+</html>
+
